@@ -1,0 +1,34 @@
+{
+    "chart_title": "Daily Water Intake",
+    "data_points": [
+        {
+            "label": "Monday",
+            "value": 13
+        },
+        {
+            "label": "Tuesday",
+            "value": 10
+        },
+        {
+            "label": "Wednesday",
+            "value": 15
+        },
+        {
+            "label": "Thursday",
+            "value": 9
+        },
+        {
+            "label": "Friday",
+            "value": 8
+        },
+        {
+            "label": "Saturday",
+            "value": 12
+        },
+        {
+            "label": "Sunday",
+            "value": 14
+        }
+
+    ]
+}
